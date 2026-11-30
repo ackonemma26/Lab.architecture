@@ -1,2 +1,2 @@
-Welcome to my packet-tracer lab,
+Welcome to my Cisco packet-tracer lab,
 username:emma and pwd: admin
